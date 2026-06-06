@@ -1,0 +1,10 @@
+server
+client
+*.o
+.remote_history
+core
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
